@@ -1,0 +1,116 @@
+{
+  "general": {
+    "meta": {
+      "tags": "موسوم بـ \"{{ tags }}\"",
+      "page": "صفحة {{ page }}"
+    },
+    "404": {
+      "title": "404 الصفحة غير موجودة",
+      "subtext_html": "الصفحة التي طلبتها غير موجودة. اضغط <a href=\"/collections/all\">هنا</a> لمتابعة التسوق."
+    },
+    "breadcrumbs": {
+      "home": "الرئيسية",
+      "home_link_title": "العودة إلى الصفحة الرئيسية"
+    },
+    "newsletter_form": {
+      "newsletter_email": "example@email.com",
+      "submit": "اشترك",
+      "confirmation": "شكرًا لاشتراكك"
+    },
+    "search": {
+      "no_results_html": "لم يتم العثور على نتائج لبحثك عن \"{{ terms }}\".",
+      "results_for_html": "نتائج البحث عن \"{{ terms }}\":",
+      "title": "ابحث عن المنتجات في متجرنا",
+      "placeholder": "ابحث في المتجر",
+      "submit": "بحث"
+    }
+  },
+
+  "blogs": {
+    "article": {
+      "author_on_date_html": "نُشر بواسطة {{ author }} بتاريخ {{ date }}",
+      "older_post": "مقالة أقدم",
+      "newer_post": "مقالة أحدث",
+      "tags": "الوسوم",
+      "comment_meta_html": "{{ author }} بتاريخ {{ date }}",
+      "read_more": "اقرأ المزيد"
+    }
+  },
+
+  "cart": {
+    "general": {
+      "title": "سلة التسوق",
+      "remove": "حذف",
+      "note": "ملاحظات خاصة للبائع",
+      "subtotal": "المجموع الفرعي",
+      "shipping_at_checkout": "يتم احتساب الشحن والضرائب عند الدفع",
+      "update": "تحديث السلة",
+      "checkout": "إتمام الشراء",
+      "empty": "سلة التسوق فارغة حاليًا.",
+      "continue_browsing_html": "تابع التسوق من <a href=\"/collections/all\">هنا</a>."
+    }
+  },
+
+  "products": {
+    "product": {
+      "sold_out": "نفد من المخزون",
+      "on_sale": "تخفيض",
+      "quantity": "الكمية",
+      "add_to_cart": "أضف إلى السلة"
+    }
+  },
+
+  "popup_quick_view": {
+    "general": {
+      "sku": "SKU:",
+      "availability": "التوفر:",
+      "in_stock": "متوفر",
+      "out_of_stock": "غير متوفر",
+      "view_full_info": "عرض التفاصيل",
+      "add_to_cart_html": "<span class=\"icon icon-shopping_basket\"></span> أضف إلى السلة"
+    }
+  },
+
+  "sentence": {
+    "words_connector": "، ",
+    "two_words_connector": " و ",
+    "last_word_connector": "، و "
+  },
+
+  "checkout": {
+    "general": {
+      "page_title": "الدفع",
+      "error_page_title": "خطأ",
+      "skip_to_content": "تخطي إلى المحتوى",
+      "breadcrumb": "مسار التنقل",
+      "continue_button_label": "متابعة",
+      "complete_purchase_button_label": "إتمام الطلب",
+      "pay_now_button_label": "ادفع الآن",
+      "authenticate_purchase_button_label": "تأكيد الدفع",
+      "edit_link_label": "تعديل",
+      "all_rights_reserved": "جميع الحقوق محفوظة {{ shop_name }}",
+      "print_policies_link_label": "طباعة",
+      "cart": "سلة المشتريات",
+      "close_modal_label": "إغلاق",
+      "expand_notice_label": "عرض المزيد",
+      "continue_to_shipping_method": "متابعة إلى الشحن",
+      "continue_to_payment_method": "متابعة إلى الدفع",
+      "continue_to_review": "مراجعة الطلب",
+      "back_to_cart": "العودة إلى السلة",
+      "choose_shipping_method": "اختر طريقة الشحن",
+      "choose_payment_method": "اختر طريقة الدفع",
+      "confirm_order_button_label": "تأكيد الطلب",
+      "submit_order_button_label": "إرسال الطلب",
+      "processing": "جاري المعالجة…"
+    },
+
+    "errors": {
+      "session_identifier_not_unique_error": "حدث خطأ أثناء الطلب، يرجى المحاولة مرة أخرى.",
+      "line_item_limit_reached": "تم الوصول إلى الحد الأقصى للعناصر.",
+      "inventory_not_found": "المنتج غير متوفر في المخزون.",
+      "email_required": "البريد الإلكتروني مطلوب.",
+      "destination_address_required": "عنوان التوصيل مطلوب.",
+      "discount_not_honoured": "كود الخصم غير صالح أو غير قابل للتطبيق."
+    }
+  }
+}

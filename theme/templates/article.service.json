@@ -1,0 +1,57 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "service-article-template",
+      "blocks": {
+        "8690a2cc-3c39-417c-b3cd-f71d29c1652f": {
+          "type": "service_list",
+          "settings": {}
+        },
+        "cd47649c-f513-45c7-bf71-789d7c09d434": {
+          "type": "newsletter",
+          "settings": {
+            "widget_sub_title": "اشترك",
+            "widget_title": "اشترك في النشرة البريدية"
+          }
+        },
+        "b3b1f8a6-7022-4605-8a2a-87fe583f6341": {
+          "type": "banner",
+          "settings": {
+            "banner_image": "shopify://shop_images/banner-1.jpg",
+            "banner_image_url": "shopify://collections/all"
+          }
+        }
+      },
+      "block_order": [
+        "8690a2cc-3c39-417c-b3cd-f71d29c1652f",
+        "cd47649c-f513-45c7-bf71-789d7c09d434",
+        "b3b1f8a6-7022-4605-8a2a-87fe583f6341"
+      ],
+      "settings": {
+        "comment_post_limit_handle": 5,
+        "tag_enable": true,
+        "tag_title": "الوسوم",
+        "social_share_enable": true,
+        "share_title": "مشاركة المقال",
+        "blog_previous_and_next_buttons_enable": true,
+        "prev_post_title": "المقال السابق",
+        "next_post_title": "المقال التالي",
+        "form_title": "إضافة تعليق",
+        "button_title": "إرسال التعليق",
+        "sidebar_handle": "left_sidebar_handle"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
