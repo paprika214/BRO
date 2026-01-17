@@ -1,0 +1,348 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "about-template",
+      "disabled": true,
+      "settings": {
+        "page_title_enable": true,
+        "page_content_enable": true
+      }
+    },
+    "about-with-image": {
+      "type": "about-with-image",
+      "blocks": {
+        "567073f9-0dbb-41ce-8d4f-f02f0b56f055": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 0,
+            "section_padding_bottom": 95,
+            "section_padding_top_md": 0,
+            "section_padding_bottom_md": 70,
+            "section_padding_top_xs": 0,
+            "section_padding_bottom_xs": 50
+          }
+        }
+      },
+      "block_order": [
+        "567073f9-0dbb-41ce-8d4f-f02f0b56f055"
+      ],
+      "settings": {
+        "about_image_enable": true,
+        "about_image": "shopify://shop_images/6.png",
+        "about_img_info_enable": true,
+        "about_img_title": "25<span>+</span>",
+        "about_img_title_2": "سنوات خبرة",
+        "about_img_dots_enable": true,
+        "about_information_enable": true,
+        "sub_title": "اعرف المزيد عن المتجر",
+        "title": "متجر موثوق للمنتجات العضوية",
+        "blockquote_content": "<p>نقدم أفضل المنتجات العضوية لضمان صحة وسلامة عملائنا.</p>",
+        "main_content_enable": true,
+        "main_content_with_list_enable": false,
+        "main_content": "<p>نحن ملتزمون بتقديم منتجات عضوية عالية الجودة، ونضمن تجربة تسوق ممتازة لجميع عملائنا.</p>",
+        "title_with_link": "",
+        "show_button": false,
+        "button_title": "خدماتنا",
+        "button_url": "shopify://blogs/services",
+        "section_color_enable": false,
+        "button_text_color": "#ffffff",
+        "button_bg_color": "#e53e29",
+        "button_text_hover_color": "#071c1f",
+        "button_bg_hover_color": "#071c1f"
+      }
+    },
+    "1628856443988a02ca": {
+      "type": "service-7",
+      "blocks": {
+        "1628856443988a02ca-0": {
+          "type": "service",
+          "settings": {
+            "icon_image_enable": true,
+            "service_icon_enable": true,
+            "service_icon_select": "parts_3",
+            "service_title": "جميع العلامات التجارية",
+            "service_content": "<p>نوفر خدمات لجميع أنواع العلامات التجارية مع ضمان الجودة والاحترافية.</p>",
+            "service_url": "shopify://blogs/services/car-maintenance-servicing-repairs",
+            "service_column": 4,
+            "service_column_md": 6,
+            "service_column_sm": 12,
+            "block_color_enable": false,
+            "icon_color": "#e53e29",
+            "title_color": "#071c1f",
+            "content_color": "#071c1f"
+          }
+        },
+        "1628856443988a02ca-1": {
+          "type": "service",
+          "settings": {
+            "icon_image_enable": true,
+            "service_icon_enable": true,
+            "service_icon_select": "mechanic_two",
+            "service_title": "تغيير زيت الفرامل",
+            "service_content": "<p>نوفر خدمة تغيير زيت الفرامل بكفاءة وسرعة عالية لجميع السيارات.</p>",
+            "service_url": "shopify://blogs/services/servicing-repairs-electric-car-maintenance",
+            "service_column": 4,
+            "service_column_md": 6,
+            "service_column_sm": 12,
+            "block_color_enable": false,
+            "icon_color": "#e53e29",
+            "title_color": "#071c1f",
+            "content_color": "#071c1f"
+          }
+        },
+        "1628856443988a02ca-2": {
+          "type": "service",
+          "settings": {
+            "icon_image_enable": true,
+            "service_icon_enable": true,
+            "service_icon_select": "repair",
+            "service_title": "باقة الصيانة",
+            "service_content": "<p>نوفر باقات صيانة متكاملة لضمان أداء السيارة بكفاءة عالية.</p>",
+            "service_url": "shopify://blogs/news/the-system-of-replace-the-brake-rotors",
+            "service_column": 4,
+            "service_column_md": 6,
+            "service_column_sm": 12,
+            "block_color_enable": false,
+            "icon_color": "#e53e29",
+            "title_color": "#071c1f",
+            "content_color": "#071c1f"
+          }
+        },
+        "1628856443988a02ca-3": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 115,
+            "section_padding_bottom": 90,
+            "section_padding_top_md": 75,
+            "section_padding_bottom_md": 55,
+            "section_padding_top_xs": 55,
+            "section_padding_bottom_xs": 30
+          }
+        },
+        "1628856443988a02ca-4": {
+          "type": "section_background",
+          "settings": {
+            "section_bg_color": "#f7f5eb"
+          }
+        }
+      },
+      "block_order": [
+        "1628856443988a02ca-0",
+        "1628856443988a02ca-1",
+        "1628856443988a02ca-2",
+        "1628856443988a02ca-3",
+        "1628856443988a02ca-4"
+      ],
+      "settings": {
+        "section_sub_title": "// المميزات //",
+        "section_title": "لماذا تختارنا<span>!</span>"
+      }
+    },
+    "1652017224d1527f4b": {
+      "type": "team-member",
+      "blocks": {
+        "1652017224e17b14c2-0": {
+          "type": "team_member",
+          "settings": {
+            "team_member_image": "shopify://shop_images/1.jpg",
+            "member_name": "Rosalina D. William",
+            "member_designation": "المؤسسة",
+            "facebook_url": "",
+            "twitter_url": "",
+            "linkedin_url": ""
+          }
+        },
+        "1652017224e17b14c2-1": {
+          "type": "team_member",
+          "settings": {
+            "team_member_image": "shopify://shop_images/2.jpg",
+            "member_name": "Jon Doe",
+            "member_designation": "الرئيس التنفيذي",
+            "facebook_url": "",
+            "twitter_url": "",
+            "linkedin_url": ""
+          }
+        },
+        "1652017224e17b14c2-2": {
+          "type": "team_member",
+          "settings": {
+            "team_member_image": "shopify://shop_images/3.jpg",
+            "member_name": "Alan Kamaro",
+            "member_designation": "المدير",
+            "facebook_url": "",
+            "twitter_url": "",
+            "linkedin_url": ""
+          }
+        },
+        "1652017224e17b14c2-3": {
+          "type": "team_member",
+          "settings": {
+            "team_member_image": "shopify://shop_images/4.jpg",
+            "member_name": "Chan Jaran",
+            "member_designation": "خدمة العملاء",
+            "facebook_url": "",
+            "twitter_url": "",
+            "linkedin_url": ""
+          }
+        },
+        "1652017224e17b14c2-4": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 115,
+            "section_padding_bottom": 90,
+            "section_padding_top_md": 85,
+            "section_padding_bottom_md": 60,
+            "section_padding_top_xs": 65,
+            "section_padding_bottom_xs": 40
+          }
+        }
+      },
+      "block_order": [
+        "1652017224e17b14c2-0",
+        "1652017224e17b14c2-1",
+        "1652017224e17b14c2-2",
+        "1652017224e17b14c2-3",
+        "1652017224e17b14c2-4"
+      ],
+      "settings": {
+        "section_sub_title": "",
+        "section_title": "فريق العمل",
+        "column": 3,
+        "column_md": 4,
+        "column_sm": 6
+      }
+    },
+    "16288568507f0ca58c": {
+      "type": "testimonial-3",
+      "blocks": {
+        "16288568507f0ca58c-0": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/5.jpg",
+            "testionial_author": "Ethan James",
+            "testionial_author_designation": "المشرف",
+            "testionial_content": "<p>تجربة رائعة، منتجات ممتازة وخدمة سريعة.</p>"
+          }
+        },
+        "16288568507f0ca58c-1": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/6.jpg",
+            "testionial_author": "Rosalina D. William",
+            "testionial_author_designation": "المؤسسة",
+            "testionial_content": "<pخدمة ممتازة وجودة عالية للمنتجات.</p>"
+          }
+        },
+        "16288568507f0ca58c-2": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/7.jpg",
+            "testionial_author": "Jacob William",
+            "testionial_author_designation": "المدير",
+            "testionial_content": "<p>أنصح الجميع بالتعامل مع هذا المتجر.</p>"
+          }
+        },
+        "16288568507f0ca58c-3": {
+          "type": "testimonial",
+          "disabled": true,
+          "settings": {
+            "testionial_author": "Liam Mason",
+            "testionial_author_designation": "موظف",
+            "testionial_content": "<p>تجربة جيدة، خدمة محترفة.</p>"
+          }
+        },
+        "16288568507f0ca58c-4": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 115,
+            "section_padding_bottom": 70,
+            "section_padding_top_md": 75,
+            "section_padding_bottom_md": 30,
+            "section_padding_top_xs": 55,
+            "section_padding_bottom_xs": 30
+          }
+        },
+        "16288568507f0ca58c-5": {
+          "type": "section_background",
+          "settings": {
+            "section_bg_color": "#f2f6f7"
+          }
+        }
+      },
+      "block_order": [
+        "16288568507f0ca58c-0",
+        "16288568507f0ca58c-1",
+        "16288568507f0ca58c-2",
+        "16288568507f0ca58c-3",
+        "16288568507f0ca58c-4",
+        "16288568507f0ca58c-5"
+      ],
+      "settings": {
+        "section_sub_title": "آراء العملاء",
+        "section_title": "ملاحظات العملاء",
+        "column": 3,
+        "column_md": 2,
+        "column_sm": 1,
+        "autoplay_true": false,
+        "autoplay_speed": 7000,
+        "section_color_enable": false,
+        "sub_title_color": "#e53e29",
+        "title_color": "#071c1f",
+        "title_highlight_color": "#e53e29"
+      }
+    },
+    "1628856878846e0d52": {
+      "type": "latest-blog",
+      "blocks": {
+        "1628856878846e0d52-0": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 115,
+            "section_padding_bottom": 90,
+            "section_padding_top_md": 75,
+            "section_padding_bottom_md": 50,
+            "section_padding_top_xs": 55,
+            "section_padding_bottom_xs": 0
+          }
+        }
+      },
+      "block_order": [
+        "1628856878846e0d52-0"
+      ],
+      "settings": {
+        "section_sub_title": "المدونة & الأخبار",
+        "section_title": "آخر الأخبار",
+        "blog_handle": "news",
+        "blog_limit_handle": 6,
+        "blog_style": "style_2",
+        "author_name_enable": true,
+        "comment_enable": true,
+        "blog_description_enable": true,
+        "blog_date_enable": true,
+        "read_more_title": "اقرأ المزيد",
+        "blog_column": 3,
+        "blog_column_md": 2,
+        "blog_column_sm": 1,
+        "autoplay_true": false,
+        "autoplay_speed": 7000
+      }
+    }
+  },
+  "order": [
+    "main",
+    "about-with-image",
+    "1628856443988a02ca",
+    "1652017224d1527f4b",
+    "16288568507f0ca58c",
+    "1628856878846e0d52"
+  ]
+}

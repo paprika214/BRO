@@ -1,0 +1,185 @@
+<div class="list-collections-slider">
+  <div class="container">
+    <div class="slick-slider-wrapper">
+      {% for collection in collections %}
+        {% unless collection.handle == 'frontpage' %}
+        <div class="slider-item">
+          <div class="ltn__category-item text-center">
+            <div class="ltn__category-item-img">
+              {% assign image = collection.featured_image %}
+              <a href="{{ collection.url }}" class="image-position-wrapper" style="padding-bottom: {{ 1 | divided_by: image.aspect_ratio | times: 100 }}%;">
+                <img src="{{ image | img_url: '600x' }}"
+                     alt="{{ image.alt | escape }}"
+                     loading="lazy"
+                     class="image-position-size">
+              </a>
+            </div>
+            <div class="ltn__category-item-name">
+              <h5><a href="{{ collection.url }}">{{ collection.title }}</a></h5>
+            </div>
+          </div>
+        </div>
+        {% endunless %}
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+  {
+    "name": "All Collection List",
+    "settings": [
+		{
+          "type": "header",
+          "content": "Collection Settings"
+		},
+		{
+          "type": "radio",
+          "id": "collection_type",
+          "label": "Collection Type",
+		  "options":[
+				{
+					"label": "Collection Product",
+					"value": "collection_product"
+				},
+				{
+					"label": "Collection Image",
+					"value": "collection_image"
+				}
+			],
+			"default": "collection_image"
+      	},
+		{
+          "type": "radio",
+          "id": "collection_handle",
+          "label": "Collection Handle",
+		  "options":[
+				{
+					"label": "Custom Collection",
+					"value": "custom_collection"
+				},
+				{
+					"label": "All Collection",
+					"value": "all_collection"
+				}
+			],
+			"default": "all_collection"
+      	},
+		{
+          "type": "header",
+          "content": "Collection/Product Opitons"
+		},
+		{
+          "type": "select",
+          "id": "section_text_align",
+          "label": "Heading Text Align",
+		  "options":[
+				{
+					"label": "Left",
+					"value": "section_text_left"
+				},
+				{
+					"label": "Center",
+					"value": "section_text_center"
+				},
+				{
+					"label": "Right",
+					"value": "section_text_right"
+				}
+			],
+			"default": "section_text_center"
+      	},
+		{
+          "type": "select",
+          "id": "product_column",
+          "label": "Column (Desktop)",
+		  "options":[
+				{
+                    "label": "2",
+                    "value": "6"
+                },
+                {
+                    "label": "3",
+                    "value": "4"
+                },
+                {
+                    "label": "4",
+                    "value": "3"
+                }
+			],
+			"default": "3"
+      	},
+		{
+          "type": "select",
+          "id": "product_column_md",
+          "label": "Column (Tablet)",
+		  "options":[
+				{
+                    "label": "2",
+                    "value": "6"
+                },
+                {
+                    "label": "3",
+                    "value": "4"
+                },
+                {
+                    "label": "4",
+                    "value": "3"
+                }
+			],
+			"default": "4"
+      	},
+		{
+          "type": "select",
+          "id": "product_column_xs",
+          "label": "Column (Mobile)",
+		  "options":[
+				{
+                    "label": "1",
+                    "value": "12"
+                },
+                {
+                    "label": "2",
+                    "value": "6"
+                }
+			],
+			"default": "12"
+      	},
+		{
+            "type": "range",
+            "id": "products_limit_handle",
+            "min": 2,
+            "max": 12,
+            "step": 1,
+            "label": "Product Limit",
+            "default": 4,
+			"info": "How many products show on per collection"
+        },
+		{
+          "type": "text",
+          "id": "more_title",
+          "label": "More Title",
+		  "default": "More"
+      	}
+	],
+	"blocks":[
+	   {
+          "type": "custom_collection",
+          "name": "Custom Collection",
+          "settings": [
+              {
+                  "type": "collection",
+                  "id": "featured_product_handle",
+                  "label": "Select Collection"
+              }
+          ]
+       }
+	]
+  }
+{% endschema %}
+
+{% stylesheet %}
+{% endstylesheet %}
+
+{% javascript %}
+{% endjavascript %}

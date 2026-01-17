@@ -1,0 +1,100 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "faq-template",
+      "blocks": {
+        "b4ddd343-ac20-436c-833f-9c70711e9ea6": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "كيف أشتري منتجاً؟",
+            "accordion_content": "<p>يمكنك تصفح المنتجات، اختيار ما ترغب به، ثم إضافته إلى سلة التسوق وإتمام عملية الدفع بسهولة.</p>"
+          }
+        },
+        "5ec84107-b5f9-4527-8b26-b4f17e6734ea": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "كيف أسترجع الأموال من الموقع؟",
+            "accordion_content": "<p>يمكنك تقديم طلب استرجاع من خلال صفحة الطلبات، وسيتم معالجة طلبك وفق سياسة الاسترجاع لدينا.</p>"
+          }
+        },
+        "5d4d803b-de02-446c-9ff7-ac28338ad92c": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "أنا مستخدم جديد. من أين أبدأ؟",
+            "accordion_content": "<p>ابدأ بإنشاء حسابك، ثم تصفح المنتجات واختر ما يناسبك، وأضفه إلى سلة التسوق لإتمام الطلب.</p>"
+          }
+        },
+        "a6f4b0dd-71f1-4b2c-ae5b-784bba63b7aa": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "المرتجعات والاسترداد",
+            "accordion_content": "<p>يمكنك إعادة المنتجات وفق سياسة الاسترجاع لدينا واسترداد أموالك خلال المدة المحددة.</p>"
+          }
+        },
+        "7994fb03-7923-4cca-b5ba-9062b6a3efba": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "هل بياناتي آمنة؟",
+            "accordion_content": "<p>نحن نستخدم أحدث تقنيات التشفير لحماية بياناتك أثناء عملية الشراء والتسجيل.</p>"
+          }
+        },
+        "077a9de1-deca-4232-9c5b-df699101aaf0": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "رمز الخصم لا يعمل",
+            "accordion_content": "<p>تأكد من كتابة الكود بشكل صحيح واتباع شروط الاستخدام الخاصة به.</p>"
+          }
+        },
+        "c6545515-b3bb-494b-a14b-c80e14b92916": {
+          "type": "faq",
+          "settings": {
+            "accordion_title": "كيف أدفع ببطاقتي الائتمانية؟",
+            "accordion_content": "<p>يمكنك الدفع باستخدام أي بطاقة ائتمانية معتمدة عبر صفحة الدفع أثناء تأكيد الطلب.</p>"
+          }
+        },
+        "5b946b4c-c293-4a21-bbac-b537f6f84796": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 0,
+            "section_padding_bottom": 115,
+            "section_padding_top_md": 0,
+            "section_padding_bottom_md": 80,
+            "section_padding_top_xs": 0,
+            "section_padding_bottom_xs": 60
+          }
+        }
+      },
+      "block_order": [
+        "b4ddd343-ac20-436c-833f-9c70711e9ea6",
+        "5ec84107-b5f9-4527-8b26-b4f17e6734ea",
+        "5d4d803b-de02-446c-9ff7-ac28338ad92c",
+        "a6f4b0dd-71f1-4b2c-ae5b-784bba63b7aa",
+        "7994fb03-7923-4cca-b5ba-9062b6a3efba",
+        "077a9de1-deca-4232-9c5b-df699101aaf0",
+        "c6545515-b3bb-494b-a14b-c80e14b92916",
+        "5b946b4c-c293-4a21-bbac-b537f6f84796"
+      ],
+      "settings": {
+        "section_sub_title": "",
+        "section_title": "",
+        "contact_info_enable": true,
+        "title": "للمزيد من المساعدة تواصل مع فريق الدعم الخاص بنا.",
+        "button_title": "تواصل معنا",
+        "button_url": "shopify://pages/contact",
+        "phone_number": "+0123-456-789"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

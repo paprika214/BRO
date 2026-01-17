@@ -1,0 +1,41 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-404",
+      "blocks": {
+        "0afabd7b-4366-4ece-9139-6a4c25aa7097": {
+          "type": "section_padding",
+          "settings": {
+            "section_padding_top": 0,
+            "section_padding_bottom": 100,
+            "section_padding_top_md": 0,
+            "section_padding_bottom_md": 80,
+            "section_padding_top_xs": 0,
+            "section_padding_bottom_xs": 60
+          }
+        }
+      },
+      "block_order": [
+        "0afabd7b-4366-4ece-9139-6a4c25aa7097"
+      ],
+      "settings": {
+        "heading_404": "عذراً! خطأ 404",
+        "sub_text_404": "نأسف، الصفحة التي تبحث عنها غير موجودة!",
+        "button_title": "العودة إلى الصفحة الرئيسية",
+        "button_url": "/"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

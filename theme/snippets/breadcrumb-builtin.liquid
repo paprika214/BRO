@@ -1,0 +1,55 @@
+{% unless template == 'index' or template == 'cart' %}
+<ul class="breadcrumb-list">
+  <li>
+    <a href="{{ routes.root_url }}" title="الرئيسية">الرئيسية</a>
+  </li>
+  <li>
+    {% if template contains 'product' %}
+
+      {% if collection %}
+        {% if collection.handle %}
+          {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
+          <a href="{{ url }}">المجموعة</a>
+        {% endif %}
+      {% endif %}
+
+      <span>المنتج</span>
+
+    {% elsif template contains 'collection' and collection.handle %}
+
+      {% if current_tags %}
+        {% capture url %}{{ routes.collections_url }}/{{ collection.handle }}{% endcapture %}
+        <a href="{{ url }}">المجموعة</a>
+        <span>الوسوم</span>
+      {% else %}
+        <span>المجموعة</span>
+      {% endif %}
+
+    {% elsif template == 'blog' %}
+
+      {% if current_tags %}
+        <a href="{{ blog.url }}">المدونة</a>
+        <span>الوسوم</span>
+      {% else %}
+        <span>المدونة</span>
+      {% endif %}
+
+    {% elsif template == 'article' %}
+
+      {% if settings.rtl_enable %}
+        <span>المقال</span>
+        <a href="{{ blog.url }}">المدونة</a>
+      {% else %}
+        <a href="{{ blog.url }}">المدونة</a>
+        <span>المقال</span>
+      {% endif %}
+
+    {% elsif template contains 'page' %}
+      <span>الصفحة</span>
+
+    {% else %}
+      <span>الفئات</span>
+    {% endif %}
+  </li>
+</ul>
+{% endunless %}

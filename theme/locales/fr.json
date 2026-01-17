@@ -1,0 +1,180 @@
+{
+  "general": {
+    "meta": {
+      "tags": "موسوم بـ \"{{ tags }}\"",
+      "page": "صفحة {{ page }}"
+    },
+    "404": {
+      "title": "404 الصفحة غير موجودة",
+      "subtext_html": "الصفحة التي طلبتها غير موجودة. اضغط <a href=\"/collections/all\">هنا</a> لمتابعة التسوق."
+    },
+    "breadcrumbs": {
+      "home": "الرئيسية",
+      "home_link_title": "العودة إلى الصفحة الرئيسية"
+    },
+    "newsletter_form": {
+      "newsletter_email": "example@email.com",
+      "submit": "اشترك",
+      "confirmation": "شكرًا لاشتراكك"
+    },
+    "search": {
+      "no_results_html": "لم يتم العثور على نتائج لبحثك عن \"{{ terms }}\".",
+      "results_for_html": "نتائج البحث عن \"{{ terms }}\":",
+      "title": "ابحث عن المنتجات في متجرنا",
+      "placeholder": "ابحث في المتجر",
+      "submit": "بحث"
+    }
+  },
+
+  "blogs": {
+    "article": {
+      "author_on_date_html": "نُشر بواسطة {{ author }} بتاريخ {{ date }}",
+      "older_post": "مقالة أقدم",
+      "newer_post": "مقالة أحدث",
+      "tags": "الوسوم",
+      "comment_meta_html": "{{ author }} بتاريخ {{ date }}",
+      "read_more": "اقرأ المزيد"
+    },
+    "comments": {
+      "title": "اترك تعليقًا",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "message": "الرسالة",
+      "post": "إرسال التعليق",
+      "moderated": "يرجى العلم أن التعليقات تحتاج إلى موافقة قبل النشر",
+      "success_moderated": "تم إرسال تعليقك بنجاح وسيتم نشره بعد المراجعة.",
+      "success": "تم نشر تعليقك بنجاح، شكرًا لك!",
+      "with_count": {
+        "one": "{{ count }} تعليق",
+        "other": "{{ count }} تعليقات"
+      }
+    },
+    "sidebar": {
+      "recent_articles": "أحدث المقالات",
+      "categories": "التصنيفات"
+    }
+  },
+
+  "cart": {
+    "general": {
+      "title": "سلة التسوق",
+      "remove": "حذف",
+      "note": "ملاحظات خاصة للبائع",
+      "subtotal": "المجموع الفرعي",
+      "shipping_at_checkout": "يتم احتساب الشحن والضرائب عند الدفع",
+      "update": "تحديث السلة",
+      "checkout": "إتمام الشراء",
+      "empty": "سلة التسوق فارغة حاليًا.",
+      "continue_browsing_html": "تابع التسوق من <a href=\"/collections/all\">هنا</a>.",
+      "close_cart": "إغلاق السلة",
+      "savings_html": "وفرت {{ price }}",
+      "reduce_quantity": "تقليل الكمية",
+      "increase_quantity": "زيادة الكمية"
+    },
+    "label": {
+      "product": "المنتج",
+      "price": "السعر",
+      "quantity": "الكمية",
+      "total": "الإجمالي"
+    }
+  },
+
+  "collections": {
+    "general": {
+      "all_of_collection": "جميع {{ collection }}",
+      "no_matches": "عذرًا، لا توجد منتجات في هذا القسم",
+      "link_title": "تصفح قسم {{ title }}",
+      "grid_view": "عرض شبكي",
+      "list_view": "عرض قائمة",
+      "items_with_count": {
+        "one": "{{ count }} منتج",
+        "other": "{{ count }} منتجات"
+      }
+    },
+    "sidebar": {
+      "tags": "الوسوم"
+    },
+    "sorting": {
+      "title": "ترتيب حسب",
+      "featured": "المميز",
+      "best_selling": "الأكثر مبيعًا",
+      "az": "من الألف إلى الياء",
+      "za": "من الياء إلى الألف",
+      "price_ascending": "السعر: من الأقل للأعلى",
+      "price_descending": "السعر: من الأعلى للأقل",
+      "date_descending": "الأحدث",
+      "date_ascending": "الأقدم"
+    },
+    "onboarding": {
+      "modal_title": "ستعرض هذه الصفحة جميع منتجات متجرك",
+      "no_products_html": "لا توجد منتجات حاليًا، عند إضافتها ستظهر هنا تلقائيًا.",
+      "add_product": "إضافة منتج"
+    }
+  },
+
+  "contact": {
+    "form": {
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "message": "الرسالة",
+      "send": "إرسال",
+      "post_success": "شكرًا لتواصلك معنا، سنرد عليك في أقرب وقت."
+    }
+  },
+
+  "customer": {
+    "account": {
+      "title": "حسابي",
+      "details": "تفاصيل الحساب",
+      "view_addresses": "عرض العناوين",
+      "return": "العودة إلى تفاصيل الحساب"
+    },
+    "login": {
+      "title": "تسجيل الدخول",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "forgot_password": "نسيت كلمة المرور؟",
+      "sign_in": "دخول",
+      "cancel": "العودة للمتجر",
+      "guest_title": "المتابعة كزائر",
+      "guest_continue": "متابعة"
+    }
+  },
+
+  "products": {
+    "general": {
+      "previous_product_html": "← المنتج السابق",
+      "next_product_html": "المنتج التالي →",
+      "from_text_html": "ابتداءً من {{ price }}",
+      "sale_price": "سعر التخفيض",
+      "regular_price": "السعر الأصلي"
+    },
+    "product": {
+      "sold_out": "نفد من المخزون",
+      "on_sale": "تخفيض",
+      "new": "جديد",
+      "on_sale_from_html": "<strong>عرض</strong> ابتداءً من {{ price }}",
+      "unavailable": "يرجى اختيار خيار",
+      "compare_at": "مقارنة",
+      "quantity": "الكمية",
+      "add_to_cart": "أضف إلى السلة"
+    }
+  },
+
+  "popup_quick_view": {
+    "general": {
+      "sku": "SKU:",
+      "barcode": "الباركود:",
+      "availability": "التوفر:",
+      "in_stock": "متوفر",
+      "out_of_stock": "غير متوفر",
+      "many_in_stock": "متوفر بكثرة",
+      "view_full_info": "عرض التفاصيل",
+      "add_to_cart_html": "<span class=\"icon icon-shopping_basket\"></span> أضف إلى السلة",
+      "added_html": "<span class=\"icon icon-shopping_basket\"></span> تمت الإضافة",
+      "error_html": "<span class=\"icon icon-shopping_basket\"></span> الحد الأقصى للمنتج",
+      "wait_html": "<span class=\"icon icon-shopping_basket\"></span> الرجاء الانتظار"
+    }
+  }
+}
