@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "slug": "broccoli-fresh-bundle",
+    "name": "باقة بروكلي طازج",
+    "shortDescription": "حصاد يومي طازج للطبخ الصحي",
+    "category": "الخضروات",
+    "price": 29.9,
+    "image": "https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?auto=format&fit=crop&w=800&q=80",
+    "description": "باقة بروكلي طازجة من مزارع محلية، مناسبة للطهي اليومي والوصفات الصحية.",
+    "stock": 35
+  },
+  {
+    "id": 2,
+    "slug": "organic-spinach-pack",
+    "name": "سبانخ عضوية",
+    "shortDescription": "أوراق غنية بالفيتامينات",
+    "category": "الخضروات",
+    "price": 19.5,
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=800&q=80",
+    "description": "سبانخ عضوية نظيفة ومعبأة بعناية للحفاظ على الجودة والطزاجة.",
+    "stock": 42
+  },
+  {
+    "id": 3,
+    "slug": "family-fruit-box",
+    "name": "صندوق فواكه عائلي",
+    "shortDescription": "تشكيلة موسمية متكاملة",
+    "category": "الفواكه",
+    "price": 79,
+    "image": "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=80",
+    "description": "صندوق فواكه متنوع للعائلة يشمل أصنافًا مختارة بعناية من الفواكه الموسمية.",
+    "stock": 18
+  },
+  {
+    "id": 4,
+    "slug": "premium-olive-oil",
+    "name": "زيت زيتون فاخر",
+    "shortDescription": "عصر أول على البارد",
+    "category": "البقالة",
+    "price": 58,
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=800&q=80",
+    "description": "زيت زيتون بكر ممتاز بنكهة متوازنة، مناسب للسلطات والطبخ اليومي.",
+    "stock": 26
+  },
+  {
+    "id": 5,
+    "slug": "whole-wheat-bread-set",
+    "name": "خبز قمح كامل",
+    "shortDescription": "مخبوز يوميًا",
+    "category": "المخبوزات",
+    "price": 15,
+    "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+    "description": "خبز قمح كامل طازج بقوام طري، خيار مثالي لوجبات الإفطار والسندويشات.",
+    "stock": 50
+  },
+  {
+    "id": 6,
+    "slug": "protein-snack-mix",
+    "name": "خليط سناك بروتيني",
+    "shortDescription": "مكسرات وبذور للطاقة",
+    "category": "السناكات",
+    "price": 35,
+    "image": "https://images.unsplash.com/photo-1515543904379-3d757afe72e7?auto=format&fit=crop&w=800&q=80",
+    "description": "سناك غني بالبروتين من المكسرات والبذور لدعم النشاط خلال اليوم.",
+    "stock": 33
+  }
+]
