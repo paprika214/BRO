@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إتمام الشراء | Broccoli Store</title>
+  <link rel="stylesheet" href="/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="/" class="brand">Broccoli Store</a>
+      <nav class="nav">
+        <a href="/">الرئيسية</a>
+        <a href="/cart">السلة</a>
+        <a href="/contact">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container checkout-layout">
+    <section class="box">
+      <h1>بيانات الشحن</h1>
+      <form id="checkout-form">
+        <label>الاسم الكامل</label>
+        <input required name="name" />
+
+        <label>البريد الإلكتروني</label>
+        <input required type="email" name="email" />
+
+        <label>رقم الجوال</label>
+        <input required name="phone" />
+
+        <label>المدينة</label>
+        <input required name="city" />
+
+        <label>العنوان التفصيلي</label>
+        <input required name="address" />
+
+        <label>طريقة الدفع</label>
+        <select name="paymentMethod">
+          <option value="cash_on_delivery">الدفع عند الاستلام</option>
+          <option value="bank_transfer">تحويل بنكي</option>
+        </select>
+      </form>
+      <button class="btn" id="submit-order">تأكيد الطلب</button>
+      <p id="checkout-message"></p>
+    </section>
+
+    <aside class="box">
+      <h2>ملخص الطلب</h2>
+      <div id="checkout-summary"></div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container">نظام متجر مستقل بدون Shopify</div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
